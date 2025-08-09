@@ -1,0 +1,6 @@
+@PSLPROBACK_HostAddress = http://localhost:5003
+
+GET {{PSLPROBACK_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
